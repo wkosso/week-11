@@ -2,6 +2,7 @@ from sklearn.cluster import KMeans
 import seaborn
 import pandas as pd
 from time import time
+import numpy as np
 
 
 def kmeans(X,k):
